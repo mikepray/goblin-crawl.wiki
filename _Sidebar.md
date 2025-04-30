@@ -1,0 +1,2 @@
+* Inventory
+* Drops
